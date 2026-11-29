@@ -40,7 +40,7 @@ Care | backend-microservice | HLD-MEDO-CARE-001@1.0 | approved
 
 ### 2.2 Component place in system
 
-The Care Service is the `medo-care` repository — one autonomous repo under GitHub owner `kiro-ai-bit` (`inherited:.scratch/medo-lld/issues/02-repo-shared-package-layout.md@2026-11-23`), built as the `care` container in the shared Docker Compose stack on AWS EC2 `t3.micro` (`inherited:HLD-MEDO-CARE-001@1.0#12.1`). It realizes the HLD's ten blocks as modules inside `Infrastructure/`, `Core/`, `Application/`, `WebAPI/` + `planning/` + `tests/` (Architecture Standard lines 169–218). It does NOT design: user accounts/sessions/JWT issuance (Identity), invite email delivery/feed/push (Notification), medicine/schedule/dose data, gateway routing (Caddy), frontend screens (Frontend LLD), or `@kiro-ai-bit/eventing` package internals.
+The Care Service is the `medo-care` repository — one autonomous repo under GitHub owner `kiro-ai-bit` (`inherited:.scratch/medo-lld/issues/02-repo-shared-package-layout.md@2026-11-23`), built as the `care` container in the shared Docker Compose stack on AWS EC2 `t3.small` (`inherited:HLD-MEDO-CARE-001@1.0#12.1`). It realizes the HLD's ten blocks as modules inside `Infrastructure/`, `Core/`, `Application/`, `WebAPI/` + `planning/` + `tests/` (Architecture Standard lines 169–218). It does NOT design: user accounts/sessions/JWT issuance (Identity), invite email delivery/feed/push (Notification), medicine/schedule/dose data, gateway routing (Caddy), frontend screens (Frontend LLD), or `@kiro-ai-bit/eventing` package internals.
 
 ### 2.3 Implementation goals
 
